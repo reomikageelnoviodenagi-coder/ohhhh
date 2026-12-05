@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="stalkermod"
+version="1.0.0"
+displayName="The Stalker"
+description='''
+A relentless serial stalker hunts you across the world.
+It watches from the treeline, closes in when you look away, and then it runs you down.
+Multiplayer ready: every player gets their own stalker.
+'''
+
+[[dependencies.stalkermod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.stalkermod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

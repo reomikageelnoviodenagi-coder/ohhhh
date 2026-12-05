@@ -1,0 +1,16 @@
+{
+  "entity.stalkermod.stalker": "El Acechador",
+  "item.stalkermod.stalker_spawn_egg": "Huevo generador de Acechador",
+  "item.stalkermod.banishing_charm": "Amuleto de destierro",
+  "item.stalkermod.banishing_charm.used": "El amuleto se consume. Algo grita a lo lejos...",
+  "item.stalkermod.banishing_charm.nothing": "Nada te vigila... por ahora.",
+  "subtitles.stalkermod.jumpscare": "Algo grita",
+  "subtitles.stalkermod.sting": "Crece el terror",
+  "subtitles.stalkermod.static": "Estática crepita",
+  "subtitles.stalkermod.heartbeat": "Latido del corazón",
+  "subtitles.stalkermod.whisper": "Susurros",
+  "subtitles.stalkermod.step": "Pisada pesada",
+  "subtitles.stalkermod.growl": "El Acechador gruñe",
+  "subtitles.stalkermod.chase": "Persecución",
+  "subtitles.stalkermod.banish": "Tintinea el amuleto"
+}

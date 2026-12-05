@@ -1,0 +1,16 @@
+{
+  "entity.stalkermod.stalker": "The Stalker",
+  "item.stalkermod.stalker_spawn_egg": "Stalker Spawn Egg",
+  "item.stalkermod.banishing_charm": "Banishing Charm",
+  "item.stalkermod.banishing_charm.used": "The charm burns away. Something screams in the distance...",
+  "item.stalkermod.banishing_charm.nothing": "Nothing is watching you... for now.",
+  "subtitles.stalkermod.jumpscare": "Something screams",
+  "subtitles.stalkermod.sting": "Dread swells",
+  "subtitles.stalkermod.static": "Static crackles",
+  "subtitles.stalkermod.heartbeat": "Heart pounds",
+  "subtitles.stalkermod.whisper": "Whispering",
+  "subtitles.stalkermod.step": "Heavy footstep",
+  "subtitles.stalkermod.growl": "The Stalker growls",
+  "subtitles.stalkermod.chase": "Pursuit",
+  "subtitles.stalkermod.banish": "Charm chimes"
+}

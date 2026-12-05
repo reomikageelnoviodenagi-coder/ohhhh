@@ -1,0 +1,11 @@
+{
+  "jumpscare":     { "subtitle": "subtitles.stalkermod.jumpscare", "sounds": [ { "name": "stalkermod:jumpscare", "stream": false } ] },
+  "sting":         { "subtitle": "subtitles.stalkermod.sting",     "sounds": [ { "name": "stalkermod:sting", "stream": false } ] },
+  "static_burst":  { "subtitle": "subtitles.stalkermod.static",    "sounds": [ { "name": "stalkermod:static_burst", "stream": false } ] },
+  "heartbeat":     { "subtitle": "subtitles.stalkermod.heartbeat", "sounds": [ { "name": "stalkermod:heartbeat", "stream": false } ] },
+  "whisper":       { "subtitle": "subtitles.stalkermod.whisper",   "sounds": [ { "name": "stalkermod:whisper", "stream": false } ] },
+  "step":          { "subtitle": "subtitles.stalkermod.step",      "sounds": [ { "name": "stalkermod:step", "stream": false } ] },
+  "growl":         { "subtitle": "subtitles.stalkermod.growl",     "sounds": [ { "name": "stalkermod:growl", "stream": false } ] },
+  "chase":         { "subtitle": "subtitles.stalkermod.chase",     "sounds": [ { "name": "stalkermod:chase", "stream": false } ] },
+  "banish":        { "subtitle": "subtitles.stalkermod.banish",    "sounds": [ { "name": "stalkermod:banish", "stream": false } ] }
+}
